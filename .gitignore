@@ -1,0 +1,21 @@
+# WordPress core
+/wp-admin/
+/wp-includes/
+/wp-content/uploads/
+/wp-content/cache/
+/wp-content/updraft/
+
+# Config
+wp-config.php
+
+# Backups / DB
+*.zip
+*.sql
+*.gz
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
